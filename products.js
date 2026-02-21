@@ -1,0 +1,67 @@
+// products.js — Pre-loaded Pokemon cards and Funko Pops with Target TCINs
+
+const PRODUCTS = [
+  // ── Pokemon Cards ──────────────────────────────────────────────
+  { id: "t89515777", tcin: "89515777", name: "Pokemon TCG: Scarlet & Violet Booster Pack", category: "pokemon", url: "https://www.target.com/p/-/A-89515777" },
+  { id: "t89773865", tcin: "89773865", name: "Pokemon TCG: Paradox Rift Booster Bundle", category: "pokemon", url: "https://www.target.com/p/-/A-89773865" },
+  { id: "t54191097", tcin: "54191097", name: "Pokemon TCG: Elite Trainer Box", category: "pokemon", url: "https://www.target.com/p/-/A-54191097" },
+  { id: "t89292490", tcin: "89292490", name: "Pokemon TCG: 151 Ultra Premium Collection", category: "pokemon", url: "https://www.target.com/p/-/A-89292490" },
+  { id: "t91952552", tcin: "91952552", name: "Pokemon TCG: Shrouded Fable ETB", category: "pokemon", url: "https://www.target.com/p/-/A-91952552" },
+  { id: "t89515778", tcin: "89515778", name: "Pokemon TCG: Booster Bundle (6 Packs)", category: "pokemon", url: "https://www.target.com/p/-/A-89515778" },
+  { id: "t92344801", tcin: "92344801", name: "Pokemon TCG: Surging Sparks Booster Bundle", category: "pokemon", url: "https://www.target.com/p/-/A-92344801" },
+  { id: "t92344802", tcin: "92344802", name: "Pokemon TCG: Stellar Crown ETB", category: "pokemon", url: "https://www.target.com/p/-/A-92344802" },
+
+  // ── Funko Pops ─────────────────────────────────────────────────
+  { id: "t88911635", tcin: "88911635", name: "Funko Pop! Pikachu #353", category: "funko", url: "https://www.target.com/p/-/A-88911635" },
+  { id: "t88911636", tcin: "88911636", name: "Funko Pop! Charizard #455", category: "funko", url: "https://www.target.com/p/-/A-88911636" },
+  { id: "t89104532", tcin: "89104532", name: "Funko Pop! Spider-Man #1160", category: "funko", url: "https://www.target.com/p/-/A-89104532" },
+  { id: "t88144890", tcin: "88144890", name: "Funko Pop! Mandalorian #402", category: "funko", url: "https://www.target.com/p/-/A-88144890" },
+  { id: "t88723411", tcin: "88723411", name: "Funko Pop! Stitch #1046", category: "funko", url: "https://www.target.com/p/-/A-88723411" },
+  { id: "t89201344", tcin: "89201344", name: "Funko Pop! Deadpool #1374", category: "funko", url: "https://www.target.com/p/-/A-89201344" },
+  { id: "t87392011", tcin: "87392011", name: "Funko Pop! Grogu #369", category: "funko", url: "https://www.target.com/p/-/A-87392011" },
+];
+
+const STORES = [
+  { id: "2107", name: "Target - Bothell", address: "22833 Bothell-Everett Hwy, Bothell, WA" },
+  { id: "1342", name: "Target - Kenmore", address: "7300 NE Bothell Way, Kenmore, WA" },
+  { id: "2492", name: "Target - Woodinville", address: "13707 NE 175th St, Woodinville, WA" },
+  { id: "0694", name: "Target - Redmond", address: "7494 164th Ave NE, Redmond, WA" },
+  { id: "0432", name: "Target - Bellevue", address: "15600 NE 8th St, Bellevue, WA" },
+  { id: "1355", name: "Target - Kirkland", address: "12165 NE 85th St, Kirkland, WA" },
+  { id: "0862", name: "Target - Lynnwood", address: "4000 184th St SW, Lynnwood, WA" },
+  { id: "0780", name: "Target - Everett", address: "1402 SE Everett Mall Way, Everett, WA" },
+  { id: "1154", name: "Target - Shoreline", address: "18505 Aurora Ave N, Shoreline, WA" },
+  { id: "0533", name: "Target - Seattle (Downtown)", address: "1401 2nd Ave, Seattle, WA" },
+  { id: "1566", name: "Target - Seattle (Ballard)", address: "14300 Aurora Ave N, Seattle, WA" },
+  { id: "0441", name: "Target - Renton", address: "743 Rainier Ave S, Renton, WA" },
+  { id: "1140", name: "Target - Federal Way", address: "1816 S 320th St, Federal Way, WA" },
+  { id: "0764", name: "Target - Tacoma", address: "3901 S Steele St, Tacoma, WA" },
+  { id: "1503", name: "Target - Spokane", address: "6302 N Division St, Spokane, WA" },
+  { id: "0274", name: "Target - Los Angeles (Hollywood)", address: "5500 W Sunset Blvd, Los Angeles, CA" },
+  { id: "2505", name: "Target - San Francisco (SOMA)", address: "789 Mission St, San Francisco, CA" },
+  { id: "0835", name: "Target - San Jose", address: "3055 Olin Ave, San Jose, CA" },
+  { id: "1434", name: "Target - Sacramento", address: "4600 Florin Rd, Sacramento, CA" },
+  { id: "1128", name: "Target - San Diego", address: "8900 Murray Dr, La Mesa, CA" },
+  { id: "2672", name: "Target - Manhattan (East Harlem)", address: "517 E 117th St, New York, NY" },
+  { id: "3225", name: "Target - Brooklyn", address: "139 Flatbush Ave, Brooklyn, NY" },
+  { id: "0845", name: "Target - Austin", address: "5600 N Lamar Blvd, Austin, TX" },
+  { id: "0761", name: "Target - Dallas", address: "8301 Lyndon B Johnson Fwy, Dallas, TX" },
+  { id: "0398", name: "Target - Houston", address: "2580 Richmond Ave, Houston, TX" },
+  { id: "0936", name: "Target - Miami", address: "7795 W Flagler St, Miami, FL" },
+  { id: "1203", name: "Target - Orlando", address: "4795 S Kirkman Rd, Orlando, FL" },
+  { id: "0582", name: "Target - Tampa", address: "4545 S Dale Mabry Hwy, Tampa, FL" },
+  { id: "0481", name: "Target - Chicago (Lincoln Park)", address: "2656 N Elston Ave, Chicago, IL" },
+  { id: "2408", name: "Target - Chicago (South Loop)", address: "1154 S Clark St, Chicago, IL" },
+  { id: "1032", name: "Target - Phoenix", address: "12647 N Tatum Blvd, Phoenix, AZ" },
+  { id: "0744", name: "Target - Denver", address: "3701 Quebec St, Denver, CO" },
+  { id: "1267", name: "Target - Atlanta", address: "375 18th St NW, Atlanta, GA" },
+  { id: "0984", name: "Target - Minneapolis", address: "1650 New Brighton Blvd, Minneapolis, MN" },
+  { id: "0650", name: "Target - Portland", address: "10775 SE Washington St, Portland, OR" },
+  { id: "1876", name: "Target - Las Vegas", address: "4001 S Maryland Pkwy, Las Vegas, NV" },
+  { id: "0930", name: "Target - Boston", address: "4 Allstate Rd, Boston, MA" },
+  { id: "2100", name: "Target - Philadelphia", address: "1600 Pattison Ave, Philadelphia, PA" },
+  { id: "1204", name: "Target - Charlotte", address: "8120 University City Blvd, Charlotte, NC" },
+  { id: "1089", name: "Target - Nashville", address: "2900 West End Ave, Nashville, TN" },
+];
+
+module.exports = { PRODUCTS, STORES };
